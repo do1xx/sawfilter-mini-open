@@ -73,6 +73,28 @@ Transmission (S21) of the 2 MHz version with u.FL, 200 MHz span around 869 MHz:
 
 The board is small and the filter has no leads; soldering it by hand needs hot air or a reflow plate. Filter quality varies between sources; the link above is the one DO1XX recommends.
 
+## Similarities and Differences of the three 869 MHz SAW Filters (3.0 × 3.0 mm)
+
+All three devices (**Abracon AFII-SW-0050**, **SAW Components SF869C** and **Tai-Saw TA2532A**) are RoHS-compliant SMD SAW filters for the 869 MHz ISM band. They share a 3.0 × 3.0 mm package, 50 Ω single-ended ports, comparable pinout (Pin 2 = Input, Pin 5 = Output, remaining pins = Ground) and a passband centered around 868–870 MHz.
+
+Typical insertion loss is in the range of 1.9–2.1 dB for all three parts. Maximum RF power handling is specified between 20 dBm and 27 dBm.
+
+### Key differences
+
+| Feature                      | Abracon AFII-SW-0050      | SAW Components SF869C     | Tai-Saw TA2532A           |
+|-----------------------------|---------------------------|---------------------------|---------------------------|
+| Passband                    | 868–870 MHz              | 868–870 MHz              | 865–873 MHz              |
+| Typical Insertion Loss      | 2.1 dB                   | 2.0 dB                   | 1.9 dB                   |
+| Max. Insertion Loss         | 2.3 dB                   | 3.0 dB                   | 3.5 dB                   |
+| Typical VSWR                | 1.6                      | 1.3                      | ~1.4 (Return Loss 13 dB) |
+| Max. RF Power               | +20 dBm                  | +25 dBm                  | +27 dBm                  |
+| Out-of-band attenuation     | Very detailed            | Good                     | Basic                    |
+| Operating Temperature       | –40 °C to +85 °C         | –40 °C to +85 °C         | –25 °C to +85 °C         |
+
+- **Abracon AFII-SW-0050**: Most detailed out-of-band attenuation specification and tight passband ripple.
+- **SAW Components SF869C**: Best typical VSWR and solid rejection performance.
+- **Tai-Saw TA2532A**: Slightly wider passband and highest power rating, but looser maximum insertion-loss and less detailed attenuation specs.
+
 ## License
 
 [CC BY-NC-SA 4.0](LICENSE)
